@@ -51,23 +51,19 @@
 
 ## 🚀 Featured Projects
 
-<div align="center">
+- 🩺 [Named Entity Recognition on Mammography Reports](https://github.com/ozanguneyli/Mamografi-Raporlarinda-Adlandirilmis-Varlik-Tanima-NER)
+- 🎞️ [Seam Carving Video Upscaler](https://github.com/ozanguneyli/SeamCarving-VideoUpscaler)
+- 💳 [Credit Card Fraud Detection](https://github.com/ozanguneyli/Credit-Card-Fraud-Detection)
+- 💬 [Sentiment Analyzer](https://github.com/ozanguneyli/Sentiment-Analyzer)
 
-[![Mamografi-Raporlarinda-Adlandirilmis-Varlik-Tanima-NER](https://github-readme-stats.vercel.app/api/pin/?username=ozanguneyli&repo=Mamografi-Raporlarinda-Adlandirilmis-Varlik-Tanima-NER&theme=tokyonight&hide_border=true)](https://github.com/ozanguneyli/Mamografi-Raporlarinda-Adlandirilmis-Varlik-Tanima-NER)
-[![SeamCarving-VideoUpscaler](https://github-readme-stats.vercel.app/api/pin/?username=ozanguneyli&repo=SeamCarving-VideoUpscaler&theme=tokyonight&hide_border=true)](https://github.com/ozanguneyli/SeamCarving-VideoUpscaler)
-[![Credit-Card-Fraud-Detection](https://github-readme-stats.vercel.app/api/pin/?username=ozanguneyli&repo=Credit-Card-Fraud-Detection&theme=tokyonight&hide_border=true)](https://github.com/ozanguneyli/Credit-Card-Fraud-Detection)
-[![Sentiment-Analyzer](https://github-readme-stats.vercel.app/api/pin/?username=ozanguneyli&repo=Sentiment-Analyzer&theme=tokyonight&hide_border=true)](https://github.com/ozanguneyli/Sentiment-Analyzer)
-
-</div>
-
-## 📊 GitHub Stats
+## 🐍 My Contributions
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ozanguneyli&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ozanguneyli&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=ozanguneyli&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ozanguneyli/ozanguneyli/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ozanguneyli/ozanguneyli/output/github-snake.svg" alt="Contribution snake animation" width="100%" />
+</picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
 
