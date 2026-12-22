@@ -10,7 +10,7 @@
 
 </div>
 
-## 👨‍💻 About Me
+## About Me
 
 ```php
 final class OzanGuneyli extends SoftwareDeveloper
@@ -22,7 +22,7 @@ final class OzanGuneyli extends SoftwareDeveloper
 }
 ```
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -73,36 +73,36 @@ final class OzanGuneyli extends SoftwareDeveloper
 
 </div>
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ozanguneyli/Mamografi-Raporlarinda-Adlandirilmis-Varlik-Tanima-NER">🩺 Mammography NER</a></h3>
+<h3><a href="https://github.com/ozanguneyli/Mamografi-Raporlarinda-Adlandirilmis-Varlik-Tanima-NER">Mammography NER</a></h3>
 <p>Named entity recognition on Turkish mammography reports.</p>
 <p><code>NLP</code> <code>NER</code></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ozanguneyli/SeamCarving-VideoUpscaler">🎞️ Video Upscaler</a></h3>
+<h3><a href="https://github.com/ozanguneyli/SeamCarving-VideoUpscaler">Video Upscaler</a></h3>
 <p>Content-aware image flattening with seam carving and AI video upscaling.</p>
 <p><code>Computer Vision</code> <code>Real-ESRGAN</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ozanguneyli/Credit-Card-Fraud-Detection">💳 Fraud Detection</a></h3>
+<h3><a href="https://github.com/ozanguneyli/Credit-Card-Fraud-Detection">Fraud Detection</a></h3>
 <p>Detects fraudulent credit card transactions with optimized threshold selection.</p>
 <p><code>Machine Learning</code> <code>Random Forest</code></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ozanguneyli/Sentiment-Analyzer">🔍 Semantic Search</a></h3>
+<h3><a href="https://github.com/ozanguneyli/Sentiment-Analyzer">Semantic Search</a></h3>
 <p>Generates text embeddings and runs similarity search on a vector database.</p>
 <p><code>Sentence Transformers</code> <code>Qdrant</code> <code>Docker</code></p>
 </td>
 </tr>
 </table>
 
-## 🐍 My Contributions
+## My Contributions
 
 <div align="center">
 
