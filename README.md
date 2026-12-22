@@ -10,51 +10,97 @@
 
 </div>
 
-## 👋 About Me
+## 👨‍💻 About Me
 
-- 💻 **Software Developer** with a Computer Engineering degree, working on real-world company projects
-- 🏢 Focused on enterprise software: maintainable, secure and compatible with existing systems
-- 🤖 Background and interest in **AI, Data Science, Computer Vision and NLP**
+```php
+final class OzanGuneyli extends SoftwareDeveloper
+{
+    public string $education = 'Computer Engineering';
+    public array  $focus     = ['Enterprise Software', 'Laravel', 'React', 'Inertia.js'];
+    public array  $interests = ['AI', 'Data Science', 'Computer Vision', 'NLP'];
+    public array  $values    = ['Maintainability', 'Security', 'Performance'];
+}
+```
 
 ## 🛠️ Tech Stack
 
-### Software Development
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Inertia](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+<div align="center">
 
-### AI & Data Science
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=yolo&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+<h4>Software Development</h4>
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white)
+<table>
+<tr>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/php/php-original.svg" width="40" height="40" alt="PHP" /><br /><sub>PHP</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/laravel/laravel-original.svg" width="40" height="40" alt="Laravel" /><br /><sub>Laravel</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/react/react-original.svg" width="40" height="40" alt="React" /><br /><sub>React</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#" /><br /><sub>C#</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/java/java-original.svg" width="40" height="40" alt="Java" /><br /><sub>Java</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" /><br /><sub>HTML5</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="40" height="40" alt="SQL Server" /><br /><sub>SQL Server</sub></td>
+</tr>
+</table>
+
+<h4>AI &amp; Data Science</h4>
+
+<table>
+<tr>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" width="40" height="40" alt="Python" /><br /><sub>Python</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/r/r-original.svg" width="40" height="40" alt="R" /><br /><sub>R</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch" /><br /><sub>PyTorch</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/tensorflow/tensorflow-original.svg" width="40" height="40" alt="TensorFlow" /><br /><sub>TensorFlow</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/keras/keras-original.svg" width="40" height="40" alt="Keras" /><br /><sub>Keras</sub></td>
+</tr>
+<tr>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="scikit-learn" /><br /><sub>scikit-learn</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/opencv/opencv-original.svg" width="40" height="40" alt="OpenCV" /><br /><sub>OpenCV</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas" /><br /><sub>Pandas</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" /><br /><sub>NumPy</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib" /><br /><sub>Matplotlib</sub></td>
+</tr>
+</table>
+
+<h4>Tools</h4>
+
+<table>
+<tr>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/git/git-original.svg" width="40" height="40" alt="Git" /><br /><sub>Git</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code" /><br /><sub>VS Code</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/anaconda/anaconda-original.svg" width="40" height="40" alt="Anaconda" /><br /><sub>Anaconda</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/jupyter/jupyter-original.svg" width="40" height="40" alt="Jupyter" /><br /><sub>Jupyter</sub></td>
+<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/rstudio/rstudio-original.svg" width="40" height="40" alt="RStudio" /><br /><sub>RStudio</sub></td>
+</tr>
+</table>
+
+</div>
 
 ## 🚀 Featured Projects
 
-- 🩺 [Named Entity Recognition on Mammography Reports](https://github.com/ozanguneyli/Mamografi-Raporlarinda-Adlandirilmis-Varlik-Tanima-NER)
-- 🎞️ [Seam Carving Video Upscaler](https://github.com/ozanguneyli/SeamCarving-VideoUpscaler)
-- 💳 [Credit Card Fraud Detection](https://github.com/ozanguneyli/Credit-Card-Fraud-Detection)
-- 💬 [Sentiment Analyzer](https://github.com/ozanguneyli/Sentiment-Analyzer)
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ozanguneyli/Mamografi-Raporlarinda-Adlandirilmis-Varlik-Tanima-NER">🩺 Mammography NER</a></h3>
+<p>Named entity recognition on Turkish mammography reports.</p>
+<p><code>NLP</code> <code>NER</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ozanguneyli/SeamCarving-VideoUpscaler">🎞️ Video Upscaler</a></h3>
+<p>Content-aware image flattening with seam carving and AI video upscaling.</p>
+<p><code>Computer Vision</code> <code>Real-ESRGAN</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ozanguneyli/Credit-Card-Fraud-Detection">💳 Fraud Detection</a></h3>
+<p>Detects fraudulent credit card transactions with optimized threshold selection.</p>
+<p><code>Machine Learning</code> <code>Random Forest</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ozanguneyli/Sentiment-Analyzer">🔍 Semantic Search</a></h3>
+<p>Generates text embeddings and runs similarity search on a vector database.</p>
+<p><code>Sentence Transformers</code> <code>Qdrant</code> <code>Docker</code></p>
+</td>
+</tr>
+</table>
 
 ## 🐍 My Contributions
 
